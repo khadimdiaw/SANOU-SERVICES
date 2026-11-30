@@ -1,0 +1,21 @@
+{
+  "id": "./",
+  "name": "SANOU SERVICES",
+  "short_name": "SANOU SERVICES",
+  "description": "Sécurité générale, sécurité incendie et nettoyage professionnel.",
+  "lang": "fr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#0b2345",
+  "icons": [
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

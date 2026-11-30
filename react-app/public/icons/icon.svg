@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="100" fill="#0b2345"/>
+  <path d="M256 55 425 120v132c0 115-69 194-169 248C156 446 87 367 87 252V120Z"
+        fill="none" stroke="#f0d99e" stroke-width="17"/>
+  <path d="M174 256l57 57 111-119" fill="none"
+        stroke="#f0d99e" stroke-width="23"
+        stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="256" y="405" fill="#ffffff" font-size="42"
+        font-family="Arial,sans-serif" font-weight="bold"
+        text-anchor="middle">SSGN</text>
+</svg>
